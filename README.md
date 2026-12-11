@@ -243,7 +243,7 @@ Search for `99` in `js/app.js` (cart drawer free-shipping message) and update th
 
 ### Update footer contact
 
-Footer HTML is repeated in every page. Search for `support@nexsurre.com` or `(+021) 345 678 910` and replace as needed, or extract the footer into a shared include if you later move to a templating setup.
+Footer HTML is repeated in every page. Search for `contact@nexsurre.com` or `+1 (321) 364-6809` and replace as needed, or extract the footer into a shared include if you later move to a templating setup.
 
 ### Home page product list
 
