@@ -1208,25 +1208,18 @@ input, select, textarea { font: inherit; }
   gap: 8px;
   margin-top: 4px;
 }
-.pay-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 52px;
-  height: 32px;
-  padding: 0 10px;
-  border-radius: 6px;
-  background: #fff;
-  color: #1a1f71;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+.pay-icons img {
+  display: block;
+  width: 46px;
+  height: auto;
 }
-.pay-badge.mc { color: #eb001b; background: #fff; }
-.pay-badge.amex { color: #fff; background: #2e77bc; min-width: 58px; }
-.pay-badge.pp { color: #003087; background: #fff; font-size: 10px; }
-.pay-badge.disc { color: #fff; background: #ff6000; }
+.checkout-pay {
+  margin: 6px 0 4px;
+}
+.checkout-pay img {
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgba(20, 26, 51, 0.15);
+}
 .footer-contact {
   margin-top: 16px;
   font-size: 13.5px;

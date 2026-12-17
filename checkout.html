@@ -48,7 +48,7 @@
 
   <div class="page-hero">
     <div class="wrap">
-      <h1 class="reveal">Checkout</h1>
+      <h1 class="reveal">Secure Checkout</h1>
       <p class="crumbs reveal reveal-delay-1"><a href="index.html">Home</a> / Checkout</p>
     </div>
   </div>
@@ -70,11 +70,11 @@
           </a>
           <p>Premium bed sheets, pillow covers and blackout curtains. Egyptian cotton, microfiber and durable fabrics — packed in value bundles for every home.</p>
           <div class="pay-icons" aria-label="Accepted payment methods">
-            <span class="pay-badge" title="Visa">VISA</span>
-            <span class="pay-badge mc" title="Mastercard">MC</span>
-            <span class="pay-badge amex" title="American Express">AMEX</span>
-            <span class="pay-badge pp" title="PayPal">PayPal</span>
-            <span class="pay-badge disc" title="Discover">DISC</span>
+            <img src="media/pay/visa.svg" alt="Visa" width="52" height="33" />
+            <img src="media/pay/mastercard.svg" alt="Mastercard" width="52" height="33" />
+            <img src="media/pay/amex.svg" alt="American Express" width="52" height="33" />
+            <img src="media/pay/paypal.svg" alt="PayPal" width="52" height="33" />
+            <img src="media/pay/discover.svg" alt="Discover" width="52" height="33" />
           </div>
         </div>
         <div>
@@ -186,6 +186,12 @@
               <label for="c-cvc">CVC</label>
               <input id="c-cvc" required placeholder="123" maxlength="4" />
             </div>
+          </div>
+          <div class="pay-icons checkout-pay" aria-label="Accepted payment methods">
+            <img src="media/pay/visa.svg" alt="Visa" width="46" height="29" />
+            <img src="media/pay/mastercard.svg" alt="Mastercard" width="46" height="29" />
+            <img src="media/pay/amex.svg" alt="American Express" width="46" height="29" />
+            <img src="media/pay/paypal.svg" alt="PayPal" width="46" height="29" />
           </div>
           <button type="submit" class="btn" style="width:100%;margin-top:12px">Place Order — ${money(total)}</button>
         </form>
